@@ -1,0 +1,1025 @@
+
+/* !!!!!!Header!!!!! */
+body{
+     margin: 0;
+}
+
+header{
+background-color: #3B6143;
+background-image: url("HeaderBackground.png");
+background-size: cover;
+
+}
+
+
+headerbackground{
+     width: 2677px;
+height: 4015px;
+padding: auto;
+}
+
+.Logo img{
+     width: 185px;
+height: 185px;
+margin-left: 54px;
+
+}
+
+.Logo{
+     display: flex;
+     align-items: center;
+justify-content: flex-start;
+}
+
+h1{
+     font-size: 100px;
+     font-family: "Roboto Condensed";
+     color: #F0F7F2;
+
+     margin-right: auto;
+     margin-left: 100px;
+
+}
+
+header ul{
+font-family: "Roboto Condensed";
+font-size: 32px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+  text-decoration: none;
+
+display: flex;
+justify-content: flex-end;
+gap: 1rem;
+list-style: none;
+flex-basis: 100%;
+margin-right: 50px;
+
+}
+
+a {
+     text-decoration: none;
+    color: #F0F7F2; 
+    text-decoration-line: underline;
+}
+
+.ButtonMain{
+     display: flex;
+justify-content: flex-end;
+gap: 1rem;
+list-style: none;
+flex-wrap: wrap;
+}
+
+button{
+     
+color: #F0F7F2;
+font-family: "Roboto Condensed";
+font-size: 20px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+border-radius: 25px;
+border-width: 0;
+background: #7A914B;
+padding: 10px 28px 10px 28px;
+margin-right: 50px;
+display: flex;
+gap: 2px;
+align-items: center;
+}
+
+button:hover{
+     background-color: #62753d;
+     cursor: pointer;
+}
+
+
+button img{
+     width: 27px;
+height: 24px;
+margin-left: 0;
+} 
+
+/* !!!!!!Heade End!!!!! */
+
+/* !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!START BAR!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! */
+.BAR{
+background-color: #E7D4AD;
+padding: 15px;
+margin-block-start: 40px;
+}
+
+.BAR ul {
+display: flex;
+justify-content: space-evenly;
+background-color: #E7D4AD;
+margin: 0;
+font-family: "Roboto Condensed";
+list-style: none;
+}
+
+.BAR a {
+
+color: #2D4A33;
+font-size: 36px;
+
+}
+
+
+
+/* !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!BAR End!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! */
+
+/* !!!!!!!!!!!!!Hero STart!!!!!!!!!!!!!! */
+.Hero{
+     background-image: url("Tree copy.png");
+     background-size: cover;
+     margin-block-start: 40px;
+}
+.HeroText{
+       background-color: rgba(30, 30, 30, 0.92);
+       
+       padding:  20px;
+     display:flex;
+   flex-direction:column;
+   align-items: center;
+   margin-left: 5%;
+width: 700px;
+ }
+
+.HeroText img{
+     margin-top: 42px;
+     width: 185px;
+height: 185px;
+}
+
+
+
+.HeroText1 p{
+     color: #B8734A;
+font-family: "Roboto Condensed";
+font-size: 99px;
+font-style: normal;
+font-weight: 700;
+line-height: 0%;
+
+padding-left: 5px;
+
+margin-block-end:45px;
+margin-block-start: 100px;
+
+}
+
+.HeroText2{
+     color: #EECB86;
+font-family: "Roboto Condensed";
+font-size: 36px;
+font-style: normal;
+font-weight: 700;
+
+margin-block-end:0px;
+margin-block-start: 0px;
+
+padding-left: 36px;
+
+}
+
+.HeroText3{
+     color: #EECB86;
+font-family: "Roboto Condensed";
+font-size: 24px;
+font-style: normal;
+font-weight: 400;
+
+padding: 0px 20px;
+margin:0%;
+
+margin-block-end:0px;
+margin-block-start: 0px;
+}
+
+
+.HeroButton{
+display: flex;
+ margin-left: 5%;
+ margin-block-end:45px;
+margin-block-start: 0px;
+}
+
+.HeroButton img{
+     width: 27.004px;
+height: 24.75px;
+ margin-top: 0px;
+}
+/* !!!!!!!!!!!!!!Hero End!!!!!!!!!!!!!! */
+
+.decorative-line{
+  border-bottom: 60px solid #7A914B;   
+  margin-block-start: 40px;
+  margin-block-end: 80px;
+}
+
+/* !!!!!!!!!!!!This is the Emergency Section !!!!!!!! */
+
+.Important{
+display: flex;
+flex-direction: row;
+justify-content: center;
+justify-content: space-around;}
+
+
+.EMERGENCY{
+background-color: #2D4A33;
+border-radius: 25px;
+width: 446px;
+height: 392px;
+
+
+
+}
+
+.EMERGENCY h1{
+font-family: "Roboto Condensed";
+font-size: 96px;
+font-style: normal;
+font-weight: 700;
+color: #E7D4AD;
+display: flex;
+justify-content: center;
+margin-left: 0px;
+
+margin-block-end:0px;
+margin-block-start: 30px;
+
+
+}
+
+.EMERGENCY h2{
+font-family: "Roboto Condensed";
+font-size: 48px;
+font-style: normal;
+font-weight: 700;
+color: #E7D4AD;
+
+display: flex;
+justify-content: center;
+margin-left: 0px;
+
+margin-block-end:0px;
+margin-block-start: 10px;
+}
+
+.EMERGENCY h3{
+font-family: "Roboto Condensed";
+font-size: 48px;
+font-style: normal;
+font-weight: 700;
+color: #E7D4AD;
+
+display: flex;
+justify-content: center;
+margin-left: 0px;
+
+margin-block-end:0px;
+margin-block-start: 10px;
+}
+
+
+.EMERGENCY h4{
+font-family: "Roboto Condensed";
+font-size: 48px;
+font-style: normal;
+font-weight: 700;
+color: #E7D4AD;
+
+display: flex;
+justify-content: center;
+margin-left: 0px;
+margin-block-end:0px;
+margin-block-start: 10px;
+}
+
+
+.LOCATIONS{
+background-color: #D59874;
+border-radius: 25px;
+width: 446px;
+height: 392px;     
+}
+
+.LOCATIONS h{
+font-family: "Roboto Condensed";
+font-size: 36px;
+font-style: normal;
+font-weight: 700;
+color: #553522;
+
+display: flex;
+justify-content: center;
+margin-left: 0px;
+
+margin-block-end:0px;
+margin-block-start: 60px;
+}
+
+.LOCATIONS p{
+     font-family: "Roboto Condensed";
+font-size: 20px;
+font-style: normal;
+font-weight: 400;
+color: #553522;
+
+display: flex;
+margin-left: 65px;
+justify-content: center;
+width: 348px;
+}
+
+/* !!!!!!!!!!!!END the Emergency Section !!!!!!!! */
+
+
+/* !!!!!!!!!!!!!!!!!!!!!!!!!!!!!Card Section Start !!!!!!!!!!!!!!!!! */
+
+
+.CARDS{
+display: flex;
+flex-direction: row; 
+justify-content: center;
+justify-content: space-around;
+}
+
+
+
+.VolunteerCard{
+background-color: #404343;
+background-image: url("Card\ Volunter.png");
+background-size: cover;
+border-radius: 31.8px;
+width: 506.188px;
+height: 562.712px;
+}
+
+.VolunteerCard p{
+color: #F0F7F2;
+text-align: center;
+font-family: "Roboto Condensed";
+font-size: 36px;
+font-style: normal;
+font-weight: 800;
+
+
+width: 315.457px;
+margin-left: 50px;
+}
+
+.Card1B{
+     margin-left: 40px;
+     margin-block-start: 200px;
+margin-block-end:0px;
+display: flex;
+}
+
+.VolunteerCard h{
+color: #F0F7F2;
+font-family: "Roboto Condensed";
+font-size: 85px;
+font-style: normal;
+font-weight: 700;
+
+display: flex;
+width: 951.56px;
+transform: rotate(90deg);
+flex-direction: column;
+
+
+
+margin-block-start: 10px;
+margin-block-end:0px;
+}
+
+
+
+ /* !!!!!!!!!!!!!!!!!!!! */
+.ServicesCard{
+background-color: #553522;
+background-image: url("Card\ Services.png");
+background-size: cover;
+border-radius: 31.8px;
+width: 506.188px;
+height: 562.712px;
+}
+
+.ServicesCard p{
+color: #F0F7F2;
+text-align: left;
+font-family: "Roboto Condensed";
+font-size: 32px;
+font-style: normal;
+font-weight: 800;
+
+width: 315.457px;
+margin-left: 50px;
+
+margin-block-end:0px;
+}
+
+.Card2B{
+     margin-left: 100px;
+     margin-block-start: 45px;
+margin-block-end:0px;
+}
+
+.ServicesCard h{
+color: #F0F7F2;
+font-family: "Roboto Condensed";
+font-size: 85px;
+font-style: normal;
+font-weight: 700;
+
+display: flex;
+width: 951.56px;
+transform: rotate(90deg);
+flex-direction: column;
+
+margin: 0;
+margin-block-start: 35px;
+margin-block-end: 5px;
+}
+
+
+
+
+/* !!!!!!!!!!!!!! */
+.EventsCard{
+background-color: #4C7E57;
+background-image: url("Card\ Events.png");
+background-size: cover;
+border-radius: 31.8px;
+width: 506.188px;
+height: 562.712px;
+}
+
+.EventsCard p{
+color: #F0F7F2;
+text-align: center;
+font-family: "Roboto Condensed";
+font-size: 36px;
+font-style: normal;
+font-weight: 800;
+
+width: 315.457px;
+margin-left: 50px;
+
+}
+
+.EventsCard h{
+color: #F0F7F2;
+font-family: "Roboto Condensed";
+font-size: 85px;
+font-style: normal;
+font-weight: 700;
+
+display: flex;
+width: 951.56px;
+transform: rotate(90deg);
+flex-direction: column;
+
+
+margin-block-start: 70px;
+margin-block-end:0px;
+}
+
+.Card3B{
+     margin-left: 150px;
+     margin-block-start: 160px;
+margin-block-end:0px;
+}
+
+/* !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!Card Section END !!!!!!!!!!!!!!!!!!!!!!!!!!! */
+
+/* !!!!!!!!!!!!!!!!!!!!!Testemonials start!!!!!!!!!!!!!!!!!! */
+
+.TESTIMONIALS{
+   background-color: #9EAF7C;
+background-image: url("Testamonial.png");
+background-size: cover;
+height: 866px;  
+margin-block-end: 40px;
+}
+
+.TESTIMONIALS h1{
+color:  #F0F7F2;
+opacity: 0.1;
+font-family: "Roboto Condensed";
+font-size: 280px;
+font-style: normal;
+font-weight: 700;
+
+display: flex;
+justify-content: center;
+
+/* margin: 0px;
+margin-block-end:0px; */
+
+z-index: 2;
+
+}
+
+
+.TESTIMONIALS h2{
+   color:  #2D4A33;
+font-family: "Roboto Condensed";
+font-size: 99px;
+font-style: normal;
+font-weight: 700;
+
+display: flex;
+justify-content: center;
+
+
+z-index: 3;
+margin-top: -400px;
+}
+
+.Testimonialline1{
+     display: flex;
+     flex: row;
+     justify-content: space-around;
+     margin-block-end: 30px;
+}
+
+.Testimonialline2{
+     display: flex;
+     flex: row;
+     justify-content: space-around;
+     margin-top: -70px;
+}
+
+
+
+.TESTIMONIALS p {
+     color:  #2D4A33;
+font-family: "Roboto Condensed";
+font-size: 24px;
+font-style: normal;
+font-weight: 400;
+
+width: 590px;
+}
+/* !!!!!!!!!!!!!!!!!!!!!!!!!!End Testimoniaals!!!!!!!!!!!!!!!!!! */
+
+
+
+
+/* !!!!!!!!!!!!!!!! START BOOOOOOKSSSSS !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! */
+
+.BooksTitle{
+     display: flex;
+     flex-direction: row;
+     justify-content: center;
+     align-items: center;
+     margin-block-end: 40px;
+}
+
+
+.BooksTitle img{
+     width: 81px;
+}
+
+.BooksTitle h{
+color:  #2D4A33;
+text-align: center;
+font-family: "Roboto Condensed";
+font-size: 96px;
+font-style: normal;
+font-weight: 700;
+padding-left: 20px;
+}
+
+.CoversDiscript {
+     display: flex;
+     justify-content: center;
+     justify-content: space-around;
+}
+
+
+.CoversDiscript p{
+     color:  #2D4A33;
+text-align: center;
+font-family: "Roboto Condensed";
+font-size: 20px;
+font-style: normal;
+font-weight: 400;
+}
+
+.CoversDiscript img{
+width: 348px;
+height: 518px;
+flex-shrink: 0;
+aspect-ratio: 174/259;
+
+box-shadow: 30px 30px 10px #B3C098 
+}
+
+
+.BookPaths{
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+
+.BookIsaac{
+   display: flex;
+flex-direction: column;  
+align-items: center;
+}
+
+
+/* !!!!!!!!!!!!!!!!!!!! END BOOKS!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! */
+
+
+
+
+
+
+/* <!-- !!!!!!!!!!!Footer Sart!!!!!!!!!!!!!!!!!!!!!!!!!! --> */
+.FOOTER{
+   background: url("FAITH FORWARD.png") #cb7e52; 
+   background-repeat: no-repeat;
+   background-position: bottom;
+   background-size: 100%;
+height: 549px;
+margin-block-start: 80px;
+}
+
+.Footerinfo p{
+     color: var(--Foundation-Yellow-yellow-200, #F7E7C7);
+font-family: "Roboto Condensed";
+font-size: 24px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+padding-left: 24px;
+margin-block-end: -20px;
+margin-block-start: -25px;
+}
+
+
+
+.Footerinfo{
+     padding-top: 114px;
+     padding-left: 72px;
+}
+
+.phone{
+     display: flex;
+     margin: 0%;
+     align-items: center;
+}
+
+.email{
+     display: flex;
+     align-items: center;
+}
+
+.location{
+     display: flex;
+     align-items: center;
+}
+
+
+.ButtonFooter button{
+     color: #6F452D;
+font-family: "Roboto Condensed";
+font-size: 20px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+border-radius: 25px;
+border-width: 0;
+background: #E7C4AF;
+padding: 10px 28px 10px 28px;
+margin-right: 50px;
+
+}
+
+.ButtonFooter{
+     display: flex;
+justify-content: flex-end;
+gap: 1rem;
+list-style: none;
+flex-wrap: wrap;
+}
+
+.ButtonFooter button:hover{
+     background-color: #a46846;
+     cursor: pointer;
+}
+
+      
+
+
+.socialicons{
+      display: flex;
+      flex-direction: row;
+      justify-content: flex-end;
+     
+gap: 2rem;
+margin-right: 50px; 
+
+
+margin-block-start: 150px;
+}
+
+
+
+ /* <!-- !!!!!!!!!!!Footer END!!!!!!!!!!!!!!!!!!!!!!!!!! --> */
+
+
+/* !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!start Our Mission!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!*/
+
+
+.MISSION{
+   background-color:  #E2CB9C;
+background-size: cover;
+margin: 0px;
+margin-block-start: 1px;
+
+}
+
+.MISSION h1{
+color:  #fffcf4;
+opacity: 0.1;
+font-family: "Roboto Condensed";
+font-size: 280px;
+font-style: normal;
+font-weight: 700;
+
+margin-top: 40px;
+display: flex;
+justify-content: center;
+
+z-index: 2;
+
+}
+
+
+.MISSION h2{
+   color:  #645538;
+font-family: "Roboto Condensed";
+font-size: 99px;
+font-style: normal;
+font-weight: 700;
+
+display: flex;
+justify-content: center;
+
+
+z-index: 3;
+margin-top: -400px;
+}
+
+.MISSION p{
+     color: var(--Foundation-Yellow-yellow-900, #645538);
+text-align: center;
+font-family: "Roboto Condensed";
+font-size: 24px;
+font-style: normal;
+font-weight: 400;
+margin:auto;
+width: 1004px;
+padding-bottom: 40px;
+}
+
+/* !!!!!!!!!!!!!MISSION END!!!!!!!!!!!!!!!!!! */
+
+
+
+ /* !!!!!!!!!!!!!!OUR Team Start!!!!!!!!!!!!!!!!!!!!!! */
+
+ 
+
+.OURTEAM h1{
+color:   #a8ccaf;
+opacity: 0.1;
+font-family: "Roboto Condensed";
+font-size: 280px;
+font-style: normal;
+font-weight: 700;
+
+margin-top: 40px;
+display: flex;
+justify-content: center;
+
+z-index: 2;
+
+}
+
+
+.OURTEAM h2{
+   color:  #2D4A33;
+font-family: "Roboto Condensed";
+font-size: 99px;
+font-style: normal;
+font-weight: 700;
+
+display: flex;
+justify-content: center;
+
+
+z-index: 3;
+margin-top: -400px;
+}
+
+.profileDawn p{
+
+color: var(--Foundation-Yellow-yellow-800, #83704A);
+font-family: "Roboto Condensed";
+font-size: 28.623px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+
+padding-left: 28px;
+text-align: center;
+}
+
+.profileDawn{
+     display:flex;
+     flex-direction: row;
+     align-items: center;
+     justify-content: center;
+
+     margin:auto;
+width: 1020px;
+}
+
+
+.Team1 p {
+
+color: var(--Foundation-Yellow-yellow-800, #83704A);
+font-family: "Roboto Condensed";
+font-size: 28.623px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+text-align: center; 
+}
+
+
+.Team1{
+     display:flex;
+     flex-direction: row;
+     align-items: center;
+     justify-content: center;
+
+     margin:auto;
+width: 1004px;
+}
+
+
+.Team2 p {
+
+color: var(--Foundation-Yellow-yellow-800, #83704A);
+font-family: "Roboto Condensed";
+font-size: 28.623px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+text-align: center;
+
+}
+
+.Team2{
+     display:flex;
+     flex-direction: row;
+     align-items: center;
+     justify-content: center;
+
+     margin:auto;
+width: 1020px;
+}
+
+.OURTEAM .decorative-line{
+       border-bottom: 60px solid #E2CB9C;
+}
+
+
+/* !!!!!!!!!!!!!!!!!!OUR TEAM END !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! */
+
+
+/* !!!!!!!!!!!!!!!!!! GOAL& STORY SART~!!!!!!!!!!!!!!!! */
+
+
+.GOALSTORY {
+   background-color:  #E2CB9C;
+background-size: cover;
+margin: 0px;
+margin-block-start: 1px;
+padding-bottom: 30px;
+
+}
+
+.GOALSTORY h1{
+color:  #fffcf4;
+opacity: 0.1;
+font-family: "Roboto Condensed";
+font-size: 280px;
+font-style: normal;
+font-weight: 700;
+
+margin-top: 40px;
+display: flex;
+justify-content: center;
+
+z-index: 2;
+
+}
+
+
+.GOALSTORY h2{
+   color:  #645538;
+font-family: "Roboto Condensed";
+font-size: 99px;
+font-style: normal;
+font-weight: 700;
+
+display: flex;
+justify-content: center;
+
+
+z-index: 3;
+margin-top: -400px;
+}
+
+.GOALSTORY p{
+     color: var(--Foundation-Yellow-yellow-900, #645538);
+text-align: center;
+font-family: "Roboto Condensed";
+font-size: 24px;
+font-style: normal;
+font-weight: 400;
+margin:auto;
+width: 1004px;
+padding-bottom: 40px;
+
+}
+
+/* !!!!!!!!!!!!!!!! */
+
+.GOALSTORY h3{
+color:  #fffcf4;
+opacity: 0.1;
+font-family: "Roboto Condensed";
+font-size: 280px;
+font-style: normal;
+font-weight: 700;
+
+margin-top: 40px;
+display: flex;
+justify-content: center;
+
+z-index: 2;
+}
+
+.GOALSTORY h4{
+   color:  #645538;
+font-family: "Roboto Condensed";
+font-size: 99px;
+font-style: normal;
+font-weight: 700;
+
+display: flex;
+justify-content: center;
+
+
+z-index: 3;
+margin-top: -500px;
+}
+
+
+
+.GOALSTORY p{
+     color: var(--Foundation-Yellow-yellow-900, #645538);
+text-align: center;
+font-family: "Roboto Condensed";
+font-size: 24px;
+font-style: normal;
+font-weight: 400;
+margin:auto;
+width: 1004px;
+padding-bottom: 40px;
+text-align: center;
+
+
+}
+
+
+
+
+
+
+/* !!!!!!!!!!!!!!!!GOALS & OUR STORY!!!!!!!!!!!!!! */
